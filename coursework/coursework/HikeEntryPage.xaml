@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="coursework.HikeEntryPage"
+             Title="Add New Hike">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <Label Text="Hike Details" FontSize="20" FontAttributes="Bold" TextColor="#2c3e50"/>
+
+            <Entry x:Name="NameEntry" Placeholder="Name of Hike" />
+            <Entry x:Name="LocationEntry" Placeholder="Location" />
+
+            <Label Text="Date of Hike:" />
+            <DatePicker x:Name="HikeDatePicker" Format="dd/MM/yyyy" />
+
+            <HorizontalStackLayout Spacing="10">
+                <Label Text="Parking Available?" VerticalOptions="Center" />
+                <Switch x:Name="ParkingSwitch" />
+            </HorizontalStackLayout>
+
+            <Entry x:Name="LengthEntry" Placeholder="Length (km)" Keyboard="Numeric" />
+
+            <Label Text="Difficulty Level:" />
+            <Picker x:Name="DifficultyPicker" Title="Select Level">
+                <Picker.Items>
+                    <x:String>High</x:String>
+                    <x:String>Medium</x:String>
+                    <x:String>Low</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Editor x:Name="DescEntry" Placeholder="Description (Optional)" HeightRequest="100" />
+
+            <Button Text="Save Hike" Clicked="OnSaveClicked" BackgroundColor="#3498db" TextColor="White" CornerRadius="10"/>
+            <Button Text="Clear Form" Clicked="OnClearClicked" BackgroundColor="#95a5a6" TextColor="White" CornerRadius="10"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

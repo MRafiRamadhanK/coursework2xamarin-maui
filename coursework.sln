@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "coursework", "coursework\coursework\coursework.csproj", "{087B044F-09EE-49F5-BD83-7D2DF8A3BACB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "coursework.Droid", "coursework\coursework.Droid\coursework.Droid.csproj", "{72865D66-5386-4EA0-902E-D06510A3BAD0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "coursework.iOS", "coursework\coursework.iOS\coursework.iOS.csproj", "{9EC99016-319B-41F3-94F6-1181ED2CDEDC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "coursework.Mac", "coursework\coursework.Mac\coursework.Mac.csproj", "{79D9D81D-8FD9-47D8-B707-5281415B9D39}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "coursework.WinUI", "coursework\coursework.WinUI\coursework.WinUI.csproj", "{EC29D62F-EB10-4765-A50B-7E3E5149F080}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{087B044F-09EE-49F5-BD83-7D2DF8A3BACB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{087B044F-09EE-49F5-BD83-7D2DF8A3BACB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{087B044F-09EE-49F5-BD83-7D2DF8A3BACB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{087B044F-09EE-49F5-BD83-7D2DF8A3BACB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72865D66-5386-4EA0-902E-D06510A3BAD0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72865D66-5386-4EA0-902E-D06510A3BAD0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72865D66-5386-4EA0-902E-D06510A3BAD0}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{72865D66-5386-4EA0-902E-D06510A3BAD0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72865D66-5386-4EA0-902E-D06510A3BAD0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72865D66-5386-4EA0-902E-D06510A3BAD0}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{9EC99016-319B-41F3-94F6-1181ED2CDEDC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9EC99016-319B-41F3-94F6-1181ED2CDEDC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9EC99016-319B-41F3-94F6-1181ED2CDEDC}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{9EC99016-319B-41F3-94F6-1181ED2CDEDC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9EC99016-319B-41F3-94F6-1181ED2CDEDC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9EC99016-319B-41F3-94F6-1181ED2CDEDC}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{79D9D81D-8FD9-47D8-B707-5281415B9D39}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79D9D81D-8FD9-47D8-B707-5281415B9D39}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79D9D81D-8FD9-47D8-B707-5281415B9D39}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{79D9D81D-8FD9-47D8-B707-5281415B9D39}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79D9D81D-8FD9-47D8-B707-5281415B9D39}.Release|Any CPU.Build.0 = Release|Any CPU
+		{79D9D81D-8FD9-47D8-B707-5281415B9D39}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{EC29D62F-EB10-4765-A50B-7E3E5149F080}.Debug|Any CPU.ActiveCfg = Debug|x64
+		{EC29D62F-EB10-4765-A50B-7E3E5149F080}.Debug|Any CPU.Build.0 = Debug|x64
+		{EC29D62F-EB10-4765-A50B-7E3E5149F080}.Release|Any CPU.ActiveCfg = Release|x64
+		{EC29D62F-EB10-4765-A50B-7E3E5149F080}.Release|Any CPU.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CA781E2B-DD5B-4A9D-BC38-F2C0295E26F9}
+	EndGlobalSection
+EndGlobal

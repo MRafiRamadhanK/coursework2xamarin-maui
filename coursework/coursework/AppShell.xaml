@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="coursework.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:coursework"
+    Shell.FlyoutBehavior="Disabled">
+
+    <TabBar>
+        <!-- Tab 1: Home -->
+        <!-- Perhatikan Route="HomeTab" -->
+        <Tab Title="Home" Icon="home_icon.png" Route="HomeTab">
+            <ShellContent ContentTemplate="{DataTemplate local:HomePage}" />
+        </Tab>
+
+        <!-- Tab 2: List -->
+        <!-- Perhatikan Route="HikesListTab" -->
+        <Tab Title="My Hikes" Icon="list_icon.png" Route="HikesListTab">
+            <ShellContent ContentTemplate="{DataTemplate local:HikesListPage}" />
+        </Tab>
+
+        <!-- Tab 3: Add New -->
+        <Tab Title="Add Hike" Icon="plus_icon.png" Route="AddHikeTab">
+            <ShellContent ContentTemplate="{DataTemplate local:HikeEntryPage}" />
+        </Tab>
+    </TabBar>
+
+</Shell>

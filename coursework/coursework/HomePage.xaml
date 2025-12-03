@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="coursework.HomePage"
+             Title="Home"
+             Shell.TabBarIsVisible="False">
+    <!-- ^^^ Baris di atas menyembunyikan Tab Bar hanya di halaman ini -->
+
+    <Grid>
+        <Grid.Background>
+            <LinearGradientBrush EndPoint="0,1">
+                <GradientStop Color="#2c3e50" Offset="0.0" />
+                <GradientStop Color="#3498db" Offset="1.0" />
+            </LinearGradientBrush>
+        </Grid.Background>
+
+        <VerticalStackLayout Spacing="20" VerticalOptions="Center" HorizontalOptions="Center">
+
+            <Image Source="dotnet_bot.png" 
+                   HeightRequest="150" 
+                   HorizontalOptions="Center" />
+
+            <Label Text="Welcome to M-Hike"
+                   TextColor="White"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Plan your next adventure with us."
+                   TextColor="#E0E0E0"
+                   FontSize="18"
+                   HorizontalOptions="Center" />
+
+            <!-- Mengganti Command dengan Clicked -->
+            <Button Text="Start Hiking"
+                    BackgroundColor="White"
+                    TextColor="#2c3e50"
+                    FontAttributes="Bold"
+                    CornerRadius="20"
+                    WidthRequest="200"
+                    Margin="0,30,0,0"
+                    Clicked="OnStartClicked"/>
+
+        </VerticalStackLayout>
+    </Grid>
+</ContentPage>
